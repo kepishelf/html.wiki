@@ -1,6 +1,3 @@
-Welcome to the html wiki!
-
-***
 
 <!doctype html public "-//w3c//dtd html 4.0 transitional//en">
 <html>
@@ -21,6 +18,8 @@ Welcome to the html wiki!
 Wx Links - Ver 7.21 08/26/23</h3></center>
 <center><table BORDER CELLPADDING=0 WIDTH="100%" >
 <caption>&nbsp;</caption>
+
+
 
 <tr>
 <th width="4%"></th>
@@ -2188,3 +2187,6 @@ maps) - <a href="http://www.rcn.montana.edu/resources/converter.aspx">Montana</a
 
 
 </body></html>
+
+</body>
+</html>
