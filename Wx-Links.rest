@@ -1,0 +1,2190 @@
+Welcome to the html wiki!
+
+***
+
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="GENERATOR" content="Microsoft FrontPage 6.0">
+   <meta name="Author" content="Jeff">
+   <title>Jeffry's Weather Links</title>
+   <!--  what style sheet  are we using -->
+   <link rel="stylesheet" type="text/css" href="wxstyle.css" title="WxStyle" media="screen"/>
+</head>
+
+
+<body>
+
+<center>
+<h3>
+Wx Links - Ver 7.21 08/26/23</h3></center>
+<center><table BORDER CELLPADDING=0 WIDTH="100%" >
+<caption>&nbsp;</caption>
+
+<tr>
+<th width="4%"></th>
+<th width="9%">Sites</th>
+<th COLSPAN="4">Forecasts</th>
+<th COLSPAN="4">Imagery</th>
+<th COLSPAN="5">Observations</th>
+</tr>
+
+<tr VALIGN=TOP>
+<th class="sub" width="4%"></th>
+
+<th class="sub" width="9%"></th>
+
+<th class="sub" width="8%">zone</th>
+
+<th class="sub" width="8%">long</th>
+
+<th class="sub" width="9%">severe</th>
+
+<th class="sub" width="4%">radar</th>
+
+<th class="sub" width="5%">nexrad</th>
+
+<th class="sub" width="11%">sat</th>
+
+<th class="sub" width="5%">ir</th>
+
+<th class="sub" width="8%">obs - cond</th>
+
+<th class="sub" width="6%">wind</th>
+
+<th class="sub" width="5%">surface</th>
+
+<th class="sub" width="5%">climate</th>
+
+<th class="sub" width="5%">Tv Local</th>
+</tr>
+
+<tr>
+<td width="4%"></td>
+
+<td width="9%"></td>
+
+<td width="8%"></td>
+
+<td width="8%"></td>
+
+<td width="9%"></td>
+
+<td width="4%"></td>
+
+<td width="5%"></td>
+
+<td width="11%"></td>
+
+<td width="5%"></td>
+
+<td width="8%"></td>
+
+<td width="6%"></td>
+
+<td width="5%"></td>
+
+<td width="5%"></td>
+
+<td width="5%"></td>
+</tr>
+
+<tr VALIGN=TOP>
+<td width="4%">
+<h3>
+Indy</h3>
+</td>
+
+<td width="9%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://www.crh.noaa.gov/ind/index.html">Ind-NWS</a></td>
+
+<td>Jeff</td>
+</tr>
+
+<tr>
+<td><a href="http://www.indywindsurf.com/wxfor.htm">Jill's-Fcst</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td><a href="http://jill.indywindsurf.com/autosnap.jpg">Jill Cam</a><br>
+&nbsp;</td>
+
+<td><a href="https://igws.indiana.edu/IHAPI/Instructions.cfm#section101">Ind Geo 
+Map</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.mwhazecam.net/indianapolis.html">Hazecam</a></td>
+
+<td><a href="http://maps.indiana.edu/index.html">IIN maps</a></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="8%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>&nbsp;</td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="http://forecast.weather.gov/MapClick.php?lat=39.942910023503146&lon=-86.2320070277201&site=ind&smap=1&unit=0&lg=en&FcstType=text">NWS</a></td>
+
+<td><a href="http://twister.sbs.ohio-state.edu/text/forecasts/zone/FPUS53.KIND">Osu</a></td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+
+<td><a href="http://www.intellicast.com/Local/USLocalStd.asp?loc=kind&seg=LocalWeather&prodgrp=Forecasts&product=Forecast&prodnav=none&pid=none">Intelli</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="https://www.windy.com/?39.979,-86.232,7">Windy</a></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="8%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>
+&nbsp;</td>
+
+<td width="80">
+<a href="http://weather.cod.edu/forecast/">COD</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="http://forecast.weather.gov/MapClick.php?w0=t&w1=td&w3=sfcwind&w4=sky&w5=pop&w6=rh&w7=thunder&w8=rain&AheadHour=0&Submit=Submit&FcstType=graphical&textField1=39.776751824818&textField2=-86.140734463277&site=ind">Meteogram</a></td>
+
+<td width="80">
+<a href="https://forecast.weather.gov/MapClick.php?lat=39.9429&lon=-86.232&unit=0&lg=english&FcstType=graphical">Winter</a></td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+
+<td width="80">
+&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="http://wwwa.accuweather.com/forecast.asp?zipcode=46205&partner=">AccuWx</a>&nbsp;</td>
+
+<td width="80"><a href="http://www.nohrsc.noaa.gov/snowfall_v2/">Snowfall</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="https://www.timeanddate.com/weather/usa/indianapolis/ext">TimeDate</a></td>
+
+<td width="80">
+<a href="http://www.nohrsc.noaa.gov/interactive/html/map.html">SnowCover</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="http://weatherspark.com/#!graphs;q=zionsville,+Indiana,+United+States">
+WxSpark</a></td>
+
+<td width="80">
+<a href="http://www.hpc.ncep.noaa.gov/pwpf/wwd_accum_probs.php?fpd=24&ptype=snow">
+Snow Prediction</a></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td width="80"></td>
+</tr>
+</table>
+</td>
+
+<td width="9%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>&nbsp;</td>
+
+<td>
+<a href="https://www.lightningmaps.org/?lang=en#m=normal;r=0;t=3;s=0;o=1;b=0.00;n=0;y=39.9793;x=-86.2322;z=8;d=2;dl=2;dc=0;">
+Lightning</a> <br>
+<font size="2">(real time)</font></td>
+</tr>
+
+<tr>
+<td>&nbsp;</td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td height="20">&nbsp;</td>
+
+<td height="20">&nbsp;</td>
+</tr>
+
+</table>
+</td>
+
+<td width="4%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>
+<a href="https://weather.cod.edu/satrad/nexrad/index.php?type=IND-N0Q-0-6">COD</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="https://www.wunderground.com/maps/radar/current/spi">Intellicast</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="http://wwwa.accuweather.com/radar-local.asp?partner=accuweather&myadc=0&zipcode=&level=local&type=re&site=kind">Accuwx</a></td>
+
+<td>
+<a href="http://wwwa.accuweather.com/radar-local.asp?partner=accuweather&myadc=0&traveler=0&zipcode=&level=local&site=KIND&type=R1&anim=loop">loop</a>&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="https://water.weather.gov/precip/">Precip</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="http://www.intellicast.com/Local/Map.aspx?location=USIN0305">Intelli 2</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://66.100.248.10/Local/USLocalWide.asp?loc=kind&seg=LocalWeather&prodgrp=NEXRADimagery&product=BaseReflectivity&prodnav=none&pid=none">Intelli</a></td>
+
+<td>
+<a href="http://66.100.248.10/Local/USLocalWide.asp?loc=kind&seg=LocalWeather&prodgrp=NEXRADimagery&product=BaseReflectivityLoop&prodnav=none">Loop</a></td>
+</tr>
+
+<tr>
+<td><a href="http://weather.cod.edu/analysis/paulradar.pl?IND">Nexlab</a></td>
+
+<td><a href="http://weather.cod.edu/loops/NCregionalrad.loop.html">Loop</a></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="11%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>
+<a href="https://weather.cod.edu/satrad/?parms=subregional-IL-02-24-0-100-1&checked=map&colorbar=undefined">
+COD Region</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="https://www.aviationweather.gov/satellite/plot?region=evv&type=vis">Aviation Wx</a></td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="http://weather.rap.ucar.edu/satellite/displaySat.php?region=EVV&itype=vis&size=large">UCAR</a></td>
+
+<td>
+<a href="http://weather.rap.ucar.edu/satellite/displaySat.php?region=EVV&itype=vis&size=large&endTime=-1&duration=3">Loop</a></td>
+</tr>
+
+<tr>
+<td><a href="http://wwwghcc.msfc.nasa.gov/cgi-bin/get-goes?satellite=GOES-8%20CONUS&info=vis&lat=39&lon=-86&zoom=2&quality=100">Nasa</a></td>
+
+<td><a href="http://wwwghcc.msfc.nasa.gov/cgi-bin/get-goes?satellite=GOES-8%20CONUS&lat=39&lon=-87&zoom=2&width=650&height=650&info=vis&type=Animation&numframes=10">Loop</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="http://wwwghcc.msfc.nasa.gov/cgi-bin/get-goes?satellite=GOES-E CONUS&info=vis&lat=40&lon=-87&zoom=1&width=1000&height=800">
+Midw</a></td>
+
+<td>
+<a href="http://wwwghcc.msfc.nasa.gov/cgi-bin/get-goes?satellite=GOES-8 CONUS&lat=40&lon=-87&zoom=2&width=1000&height=800&info=vis&type=Animation&numframes=10&zoom=1">
+Loop</a></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>
+<a href="http://www.aviationweather.gov/adds/satellite/displaysat?region=EVV&isingle=single&itype=irbw">UCAR</a></td>
+
+<td>&nbsp;<a href="http://www.aviationweather.gov/adds/satellite/displaysat?region=EVV&isingle=mult_big&itype=irbw">loop</a></td>
+</tr>
+
+<tr>
+<td><a href="http://wwwghcc.msfc.nasa.gov/cgi-bin/get-goes?satellite=GOES-8%20CONUS&info=ir&lat=39&lon=-86&zoom=2&quality=100">Nasa</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="8%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://twister.sbs.ohio-state.edu/text/obs/roundup/ASUS43.KIND">Osu</a></td>
+
+<td><a href="http://weather.noaa.gov/weather/current/KIND.html">Noaa</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="https://forecast.weather.gov/obslocal.php?warnzone=INZ039&local_place=Carmel IN&zoneid=EDT&offset=14400">Nws</a></td>
+
+<td>
+<a href="https://w1.weather.gov/data/obhistory/KIND.html">Recent</a></td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="https://www.wunderground.com/wundermap">WxStations</a><br>
+<a href="http://www.wunderground.com/wundermap/?lat=39.96730042&lon=-86.16020203&zoom=10">
+wundermap</a></td>
+
+<td>&nbsp;<a href="http://www.westfieldweather.com/">Westfield</a></td>
+</tr>
+
+<tr>
+<td><a href="https://www.in.gov/isp/2332.htm">Road Cond</a></td>
+
+<td><a href="http://breezymoon.com/homepage/traffic.html">Traffic kepi</a></td>
+</tr>
+</table>
+</td>
+
+<td width="6%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://twister.sbs.ohio-state.edu/surface/windspeed.gif">Osu&nbsp;</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://www.rap.ucar.edu/weather/surface/sfc_evv.gif">UCAR</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://twister.sbs.ohio-state.edu/text/climate/daily/climsum.KIND">Osu</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://www.wishtv.com/Global/category.asp?C=1505&nav=0Ra8">TV8</a></td>
+
+<td><a href="http://www.wishtv.com/subindex/traffic/traffic_cams">Intstate Cam</a><br>
+<a href="http://www.wishtv.com/Global/category.asp?C=31458&nav=menu35_2_16">
+Webcams</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.wthr.com/Global/category.asp?C=28215&nav=9Tao">TV13</a></td>
+
+<td><a href="http://www.wthr.com/Global/story.asp?S=824369&nav=9Tam9fFd">Cam</a></td>
+</tr>
+
+<tr>
+<td><a href="favorite.htm">traffic</a></td>
+
+<td>&nbsp; <a href="https://511in.org/">Indot Trafficwise</a></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+
+<tr VALIGN=TOP>
+<td width="4%">
+<h3>
+Sw-Mich</h3>
+</td>
+
+<td width="9%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+
+<tr>
+<td>
+<a href="http://www.indianlakemichigan.com">Ind Lake West</a></td>
+<td width="92"><a href="https://sisterlakescable.net/what-it-is">sister 
+Cable</a></td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+<td width="92">&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="http://www.wunderground.com/webcams/LifeActionCamp/1/show.html">Buchanan</a>
+</td>
+<td width="92"><a href="https://www.wunderground.com/dashboard/pws/KMIDOWAG4">
+wxStn</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.sisterlakesfire.com/camera.html">Sister Lk</a></td>
+<td width="92">&nbsp;</td>
+</tr>
+
+
+<tr>
+<td>
+&nbsp;</td>
+
+<td width="92">&nbsp;</td>
+</tr>
+
+
+
+
+<tr>
+<td>
+<a href="https://mipcm.com/">Vanderberg</a></td>
+<td width="92"></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td width="92"></td>
+</tr>
+</table>
+</td>
+
+<td width="8%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+
+<tr>
+<td>
+<a href="http://forecast.weather.gov/MapClick.php?lat=41.992734363195225&lon=-86.20584797885385&site=iwx&smap=1&unit=0&lg=en&FcstType=text">NWS</a><br>
+<a href="https://forecast.weather.gov/MapClick.php?lat=42.2348&lon=-85.5519#.Xs-_Hf9KiK4">
+KAZO</a></td>
+
+<td width="78">
+<a href="https://www.mapworkspace.com/mw/embedMap.do?size=small&legendType=both&locale=en&workspaceKey=Q0NNYXAw">
+Cass Co - GIS</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="https://www.windy.com/41.984/-86.111?clouds,2019-10-27-15,41.517,-86.111,8,m:eO7adLD">
+Windy.com</a></td>
+
+<td width="78">
+<a href="https://app.fetchgis.com/?currentMap=cass&switchingMaps=false&centerLng=-86.20395818062244&centerLat=41.98858271917978&mapZoom=14&pageSize=letter&pageOrientation=landscape&pageTitle=Cass County GIS&subTitle=&northArrow=1&rptPIN=0&rptLayer=&rptMap=1&rpt">
+GIS 2022</a></td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+
+<td width="78">
+<a href="http://www.wunderground.com/cgi-bin/findweather/getForecast?query=DOWAGIAC%2C+MI">WxU</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="https://www.wunderground.com/dashboard/pws/KMIDOWAG4">Wxstn</a></td>
+
+<td width="78">&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<font size="2">River-<br>
+<a href="https://waterdata.usgs.gov/mi/nwis/rt">Michigan</a></font></td>
+
+<td width="78"><a href="https://waterdata.usgs.gov/mi/nwis/uv?site_no=04101800">
+Dowagiac - summner</a></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td width="78"></td>
+</tr>
+</table>
+</td>
+
+<td width="8%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>
+&nbsp;</td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="http://forecast.weather.gov/MapClick.php?lat=41.99273&lon=-86.20584797885385&unit=0&lg=english&FcstType=graphical">
+Meteorgram</a></td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>&nbsp;</td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td><a href="https://www.weather.gov/marine/lmopen">Marine fcst</a></td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td><a href="http://www.coastwatch.msu.edu/twomichigans.html">Lake Mich Temps</a></td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>&nbsp;</td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td><a href="http://www.crh.noaa.gov/data/IWX/RDFIWX">NGM</a></td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="9%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><b>Webcams</b></td>
+
+<td></td>
+</tr>
+
+
+
+
+<tr>
+<td><a href="http://berriencounty.org/357/Beach-Cam">Silver Beach</a></td>
+<td>
+<a href="http://www.michigansnowcams.com/webcam_map.htm">SnowCams</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="http://surfgrandhaven.com/">Grand Haven</a></td>
+<td><a href="http://woodtv.com/weather/webcams/">WOOD</a> </td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+<td>I<a href="http://wsbt.com/weather/cameras/indian-lake">IL South</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="http://woodtv.com/weather/webcams/">MI Cams</a></td>
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="http://www.lakerart.com/links.htm">Great Lakes</a></td>
+<td>
+<a href="https://www.nd.edu/visitors/sights-sounds/webcams/domebasilica/">ND cam</a></td>
+</tr>
+
+
+
+
+<tr>
+<td>&nbsp;</td>
+
+<td></td>
+</tr>
+
+<tr>
+<td height="2"></td>
+
+<td height="2"></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="4%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>
+<a href="https://weather.cod.edu/satrad/nexrad/?parms=IWX-N0Q-0-24-100-usa-rad">
+COD</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td><a href="http://www.intellicast.com/Local/USLocalWide.asp?loc=usmict6991&seg=LocalWeather&prodgrp=RadarImagery&product=Radar&prodnav=none&pid=none">Intelli</a></td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+
+<td></td>
+</tr>
+
+<tr>
+<td><a href="http://www.wunderground.com/radar/radblast.asp?ID=GRR">WxU</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://www.intellicast.com/Local/USLocalWide.asp?loc=usmict6991&seg=LocalWeather&prodgrp=NEXRADimagery&product=BaseReflectivity&prodnav=none&pid=none">Intelli</a></td>
+
+<td>&nbsp;<a href="http://www.intellicast.com/Local/USLocalWide.asp?loc=usmict6991&seg=LocalWeather&prodgrp=NEXRADimagery&product=BaseReflectivityLoop&prodnav=none&pid=none">loop</a></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="11%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>
+<a href="https://weather.cod.edu/satrad/?parms=subregional-MI-02-24-0-100-1&checked=map&colorbar=undefined">
+COD</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td><a href="http://www.rap.ucar.edu/weather/satellite/latest_DTW.jpg">UCAR</a></td>
+
+<td>
+<a href="http://weather.rap.ucar.edu/satellite/displaySat.php?region=DTW&itype=vis&size=large&endDate=20160714&endTime=-1&duration=4">Loop</a></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="8%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://twister.sbs.ohio-state.edu/text/obs/roundup/ASUS43.KDTX">Osu</a></td>
+
+<td>
+<a href="http://www.wunderground.com/weatherstation/WXDailyHistory.asp?ID=MAS526">
+Berrien Springs</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="https://forecast.weather.gov/obslocal.php?warnzone=MIZ078&local_place=4 Miles NE Berrien Center MI&zoneid=EDT&offset=14400">Nws</a></td>
+
+<td><a href="http://weather.noaa.gov/weather/current/KBEH.html">Noaa</a></td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+
+<td>
+<a href="http://www.wunderground.com/wundermap/?lat=42.00&lon=-86.16020203&zoom=10">
+wundermap</a></td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+
+<td><a href="http://www.coastwatch.msu.edu/michigan/m.html">lake mi temps</a></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="6%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+<b>Travel-</b>
+<a href="http://flightaware.com">FlightAware</a>
+<p>
+<a href="https://www.google.com/flights/#search;f=IND;t=SLC;d=2018-03-26;r=2018-03-30;mc=m">
+Google flights</a><br>
+<a href="http://ind.fltmaps.com/en">Indy Non-Stop</a></td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+
+<tr>
+<td width="4%">
+<h3>
+National</h3>
+</td>
+
+<td width="9%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td height="18"><a href="http://www.nws.noaa.gov/">NWS</a></td>
+
+<td height="18"><a href="http://wwwa.accuweather.com/adcbin/public/index.asp">AccuWx</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.rap.ucar.edu/weather/">UCAR</a></td>
+
+<td><a href="http://weather.unisys.com/index.html">Unisys</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.city-data.com/">City Data - wx</a></td>
+
+<td></td>
+</tr>
+
+
+<tr>
+<td>&nbsp;</td>
+<td></td>
+</tr>
+
+<tr>
+<td><b><font size="2">Waterville</font></b></td>
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+
+<a href="http://features.waterville.com/propsnow/forecast/">Fcst WV</a> 
+- <a href="https://forecast.weather.gov/MapClick.php?lat=43.9509&lon=-71.5056">NWS</a></td>
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td><a href="http://www.waterville.com/cams/">SnowCam</a></td>
+<td>&nbsp;</td>
+</tr>
+
+
+</table>
+</td>
+
+<td width="8%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://weather.gov/">NWS</a></td>
+
+<td>
+<a href="http://www.erh.noaa.gov/ifps/MapClick.php?site=LWX&llon=-77.284583&rlon=-76.602083&tlat=39.570417&blat=38.890417&smap=1&mp=0&map.x=128&map.y=137">
+Baltimore</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.weather.gov/forecasts/graphical/sectors/conus.php">Graphical</a></td>
+
+<td>
+<a href="http://forecast.weather.gov/MapClick.php?lat=39.64908034967948&lon=-86.838748093449#.VtsMG7QrKK4">
+Greencastle</a>&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+&nbsp;</td>
+
+<td>
+<a href="http://www.alltravelcams.com/glacier_national_park/apgar_mountain.php">
+Glacier Park</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="http://www.windy.com.">Windy.com</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td>&nbsp;</td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="http://water.weather.gov/index.php?layer[]=0&layer[]=1&layer[]=4&timetype=RECENT&loctype=STATE&units=engl&timeframe=current&timeYYYY=2008&timeMM=9&timeDD=11&product=observed&loc=conus">
+Precip Est</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td><a href="http://www.airnow.gov/">Air Quality</a></td>
+
+<td>
+<p></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="8%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=1 WIDTH="100%" >
+<tr>
+<td><a href="http://www.rap.ucar.edu/weather/model/">UCAR Model</a></td>
+</tr>
+
+<tr>
+<td><a href="http://twister.sbs.ohio-state.edu/models.html">Osu Model</a></td>
+</tr>
+
+<tr>
+<td><a href="http://weather.unisys.com/ngm/loop/ngm_pres_loop.html">NGM loop</a></td>
+</tr>
+
+<tr>
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td><a href="https://earth.nullschool.net">Full Earth Wind</a></td>
+</tr>
+
+<tr>
+<td>- <a href="https://earth.nullschool.net/about.html">help</a></td>
+</tr>
+
+<tr>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="9%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" height="56" >
+<tr>
+<td height="15"><a href="http://www.spc.noaa.gov/">SPC</a></td>
+
+<td height="15"><a href="http://www.spc.noaa.gov/products/">Watches</a></td>
+</tr>
+
+<tr>
+<td height="15"></td>
+
+<td height="15"><a href="http://www.spc.noaa.gov/climo/">Storm-Rep</a></td>
+</tr>
+
+<tr>
+<td height="15"><a href="http://www.weather.gov/largemap.php">County Warn</a></td>
+
+<td height="15">
+<a href="http://www.justin.tv/stormchasers">StormChase</a></td>
+</tr>
+
+<tr>
+<td height="15">
+</td>
+
+<td height="15">
+<a href="http://www.extremeinstability.com/wp/">ExtremeInstability</a></td>
+</tr>
+
+<tr>
+<td height="15"><b><font size="2">Lightning</font></b></td>
+
+<td height="15">
+<a href="http://plfoto.com/105253/autor.html">Marek Nikodem</a></td>
+</tr>
+
+<tr>
+<td height="15">
+<a href="http://www.iweathernet.com/lightning/latest-lightning-strikes-on-google-maps">
+Google</a></td>
+
+<td height="15"></td>
+</tr>
+
+<tr>
+<td height="1"></td>
+
+<td height="1"></td>
+</tr>
+</table>
+</td>
+
+<td width="4%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>
+<a href="https://weather.cod.edu/satrad/?parms=continental-conus-comp_radar-24-0-100-1&checked=map&colorbar=undefined">
+COD DuPage</a></td>
+
+<td>
+<a href="https://flightaware.com/live/flex_bigmap.rvt?type=me&time=1669562400&key=0890ec005ae36d3c21261b759d4f94d1abed324b">
+World</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="https://flightaware.com/live/airport/delays">flightaware</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td height="16">
+<a href="https://radar.weather.gov/?settings=v1_eyJhZ2VuZGEiOnsiaWQiOiJuYXRpb25hbCIsImNlbnRlciI6Wy05NC4wODcsNDEuNjczXSwibG9jYXRpb24iOm51bGwsInpvb20iOjUsImxheWVyIjoiYnJlZl9xY2QifSwiYW5pbWF0aW5nIjpmYWxzZSwiYmFzZSI6InN0YW5kYXJkIiwiYXJ0Y2MiOmZhbHNlLCJjb3VudHkiOmZhbHNlLCJjd2EiOmZhbHNlLCJyZmMiOmZhbHNlLCJzdGF0ZSI6ZmFsc2UsIm1lbnUiOnRydWUsInNob3J0RnVzZWRPbmx5IjpmYWxzZSwib3BhY2l0eSI6eyJhbGVydHMiOjAuOCwibG9jYWwiOjAuNiwibG9jYWxTdGF0aW9ucyI6MC44LCJuYXRpb25hbCI6MC42fX0%3D">NWS</a><br>
+</td>
+
+<td height="16"></td>
+</tr>
+
+<tr>
+<td><a href="http://wwwa.accuweather.com/adcbin/mosaic_radar.asp?nav=home&nxtype=RE&type=still&getarea=US_&btnget=1&partner=msnbc">Accuwx</a><p>&nbsp;</td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+
+<tr>
+<td>&nbsp;</td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="11%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>
+<a href="http://weather.cod.edu/satrad/">Coll Dupage</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td><a href="https://weather.msfc.nasa.gov/goes/abi/goesEastconusband02.html">Nasa-1km&nbsp;</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td><a href="https://www.star.nesdis.noaa.gov/goes/">GEOS16</a></td>
+
+<td>
+<a href="https://www.star.nesdis.noaa.gov/GOES/GOES16_CONUS_Band.php?band=GEOCOLOR&length=24">
+East loop</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="http://www.rap.ucar.edu/weather/satellite/displaySat.php?region=US&itype=vis">UCAR</a></td>
+
+<td>
+<a href="http://weather.rap.ucar.edu/satellite/">loop</a></td>
+</tr>
+
+<tr>
+<td>
+<a href="https://www.star.nesdis.noaa.gov/GOES/sector.php?sat=G16&sector=cgl">
+Great Lakes</a></td>
+
+<td>
+&nbsp;</td>
+</tr>
+
+<tr>
+<td>
+<a href="https://epic.gsfc.nasa.gov/">DSCOVR</a></td>
+
+<td>
+<a href="http://rammb-slider.cira.colostate.edu/?sat=goes-16&z=0&im=12&ts=1&st=0&et=0&speed=130&motion=loop&map=1&lat=0&opacity[0]=1&hidden[0]=0&pause=20181015171537&slider=-1&hide_controls=0&mouse_draw=0&follow_feature=0&follow_hide=0&s=rammb-slider&sec=fu">
+Geos16 Col St.</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.ssec.wisc.edu/data/geo.html">Wisc SSEC</a></td>
+
+<td><a href="http://earthobservatory.nasa.gov/">Earth Obs</a></td>
+</tr>
+
+<tr>
+<td><a href="https://modis.gsfc.nasa.gov/gallery/showall.php">Modis 
+IOD</a></td>
+<td>&nbsp;</td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>
+<a href="http://www.rap.ucar.edu/weather/satellite/displaySat.php?region=US&itype=irbw">UCAR</a></td>
+
+<td>&nbsp;<a href="http://www.aviationweather.gov/adds/satellite/displaysat?region=US&isingle=mult_big&itype=irbw">loop</a></td>
+</tr>
+
+<tr>
+<td><a href="http://weather.msfc.nasa.gov/GOES/goes8conusir.html">Nasa</a></td>
+
+<td>&nbsp;<a href="http://www.rap.ucar.edu/weather/satellite/displaySat.php?region=US&isingle=multiple&itype=wv">
+Water</a>
+<br><a href="http://www.rap.ucar.edu/weather/satellite/displaySat.php?region=US&isingle=multiple&itype=wv">Vapor</a></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="8%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://www.faa.gov/asos/map/map.htm">Metar-map</a>
+<br><a href="ftp://weather.noaa.gov/data/observations/metar/decoded/KIND.TXT">Indy</a></td>
+
+<td><a href="http://weather.noaa.gov/weather/metar.shtml">info</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.nws.noaa.gov/oso/siteloc.shtml">Search Icao</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td><a href="http://www.rap.ucar.edu/weather/surface/stations.txt">Full
+List</a></td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td><a href="http://www.cocorahs.org/">Cocorahs</a></td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>&nbsp;</td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>&nbsp;</td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="6%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><b>Madrid</b></td>
+
+</tr>
+
+<tr>
+<td><a href="https://www.timeanddate.com/weather/spain/madrid/ext">Fcst</a></td>
+
+</tr>
+
+<tr>
+<td>
+<a href="https://www.google.es/search?q=madrid+current+weather&oq=madrid+current+weather&aqs=chrome..69i57.5897j1j4&sourceid=chrome&ie=UTF-8">
+Google</a></td>
+
+</tr>
+
+<tr>
+<td><a href="https://en.sat24.com/en/eu/visual">Sat24 - Radar, Sat, Fcst</a></td>
+
+</tr>
+
+<tr>
+<td>
+<a href="https://www.skylinewebcams.com/en/webcam/espana/comunidad-de-madrid.html">
+Webcam</a></td>
+
+</tr>
+
+<tr>
+<td><a href="http://madrid-mad.worldairportguides.com/terminal-1-map.php">
+Airport</a></td>
+
+</tr>
+
+<tr>
+<td><a href="http://www.rap.ucar.edu/weather/surface/us_mslp.gif">aa</a></td>
+
+</tr>
+
+<tr>
+<td></td>
+
+<td width="5"></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td width="5"></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td width="5"></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td width="5"></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td>
+<a href="https://www.wpc.ncep.noaa.gov/national_forecast/natfcst.php">Comp</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://www.rap.ucar.edu/weather/surface/us_temp.gif">Temp</a></td>
+
+<td> <a href="http://twister.sbs.ohio-state.edu/surface/ustemp.gif">Osu</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.rap.ucar.edu/weather/surface/us_precip.gif">Precip
+24h</a></td>
+
+<td><a href="http://www.epa.gov/airnow/">Air Qual</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.rap.ucar.edu/weather/surface/us_dewp.gif">Dewpt</a></td>
+
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td><a href="http://coolwx.com/usstats/windstats.php">wind</a></td>
+
+<td><a href="http://hint.fm/wind/">Wind2</a></td>
+</tr>
+
+<tr>
+<td><a href="https://www.aviationweather.gov/windtemp/plot">Wind @ elevation</a></td>
+
+<td><a href="https://earth.nullschool.net">Full Earth Wind</a></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="5%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+</tr>
+
+<tr>
+<td width="4%">
+<h3>Hawaii</h3>
+</td>
+
+<td width="9%">Oahu -
+<a href="http://www.prh.noaa.gov/hnl/pages/ZFP.php?county=Honolulu">Zone</a><br>
+<a href="http://www.prh.noaa.gov/data/HFO/AFDHFO">Fcst Discuss</a><br>
+<a href="https://www.hawaiiweathertoday.com/oahu.php?zone=HIZ005">HawaiiToday</a></td>
+
+<td width="8%">
+<a href="http://www.prh.noaa.gov/hnl/">NWS</a> - 
+<a href="http://www.prh.noaa.gov/hnl/pages/ZFP.php?county=Honolulu">Zone</a><br>
+<a href="http://www.prh.noaa.gov/hnl/pages/EM/index.php?county=Honolulu">honolulu</a><br>
+<a href="http://www.srh.noaa.gov/data/forecasts/HIZ025.php?warncounty=HIC001&city=Volcano">
+Volcano</a></td>
+
+<td width="8%">
+<a href="http://www.prh.noaa.gov/hnl/pages/gfe_graphics_lt.php">graphical</a><br>
+<a href="http://www.ssd.noaa.gov/goes/west/hi.html">Imagery</a></td>
+
+<td width="9%">
+<a href="http://www.prh.noaa.gov/hnl/pages/state_zones.php">zones</a><br>
+<a href="http://livesurfcamhawaii.com/oahu/northshore.html">North webcam</a><br>
+<a href="https://www.mybeachcams.com/hawaii/oahu/">South webcam</a></td>
+
+<td width="4%">Volcano<br>
+<a href="https://www.usgs.gov/observatories/hvo">USGS&nbsp; Site</a><br>
+&nbsp;</td>
+
+<td width="5%">
+<a href="http://maunakea.com/">MuanaKea</a> -
+<a href="http://maunakea.com/livecams.htm">cams</a></td>
+
+<td width="11%"><a href="http://www.avo.alaska.edu/">Alaska</a> -
+<a href="http://www.avo.alaska.edu/activity/Redoubt.php">redoubt</a></td>
+
+<td width="5%">&nbsp;</td>
+
+<td width="8%">&nbsp;</td>
+
+<td width="6%">&nbsp;</td>
+
+<td width="5%">&nbsp;</td>
+
+<td width="5%">&nbsp;</td>
+
+<td width="5%">&nbsp;</td>
+</tr>
+
+<tr>
+<td width="4%">
+<h3>
+Tropical</h3>
+</td>
+
+<td width="9%">&nbsp;<p><a href="http://www.ndbc.noaa.gov/index.shtml">Buoy</a> -
+<a href="http://www.ndbc.noaa.gov/obs.shtml">Tsunami buoy</a><br>
+<br>
+<a href="https://stakes.climatecentral.org/#12/40.7298/-74.0070?show=stakes&level=3&unit=feet&pois=hide">
+Rising Ocean Visualization</a></td>
+
+<td width="8%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="https://www.nrlmry.navy.mil/TC.html">NRL Monterey</a></td>
+
+<td><a href="http://www.tropicalstormrisk.com/">StormRisk</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.hwn.org/">Hurr Watch</a><br>
+<a href="http://mistupid.com/science/hurricane.htm">Saff/simp</a></td>
+
+<td><a href="http://www.goes.noaa.gov/browsh2.html">Atl basin2</a>
+<br><a href="http://www.fvalk.com/day_image.htm">Meostat 8</a><br>
+<a href="http://goes-rap.cira.colostate.edu/GOES-12/GEMS/Original/JPEG/Current/fulldisk_c01.jpg">
+Full disk</a><br>
+<a href="http://www.ssd.noaa.gov/PS/TROP/trop-atl.html">Noaa</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.nhc.noaa.gov/">National Hurricane Center</a></td>
+
+<td><a href="http://www.hurricaneadvisories.com/">Hurricane Advisories</a></td>
+</tr>
+
+<tr>
+<td><a href="http://www.nlmoc.navy.mil/home1.html">Naval Metoc</a></td>
+
+<td><a href="http://hurricanetrack.com/">Hurricane Track</a></td>
+</tr>
+</table>
+</td>
+
+<td width="8%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://flhurricane.com/">Central Florida&nbsp;</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td>&nbsp;</td>
+
+<td></td>
+</tr>
+
+<tr>
+<td><a href="http://meto.umd.edu/~stevenb/hurr/index.html">John's Hopkins
+Applied Physics</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td>&nbsp;</td>
+
+<td></td>
+</tr>
+
+<tr>
+<td><a href="http://www.atwc.org/">ATWC</a></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="9%">
+<table BORDER=0 CELLSPACING=0 CELLPADDING=0 COLS=2 WIDTH="100%" >
+<tr>
+<td><a href="http://wwwghcc.msfc.nasa.gov/GOES/goes8hurr.html">GHCC Tropical
+Zoom</a></td>
+
+<td><a href="http://directory.google.com/Top/Science/Earth_Sciences/Meteorology/Weather_Phenomena/Hurricanes/Alerts,_Reports,_and_Warnings/Atlantic_Ocean_Basin/?tc=1">Google
+Directory</a></td>
+</tr>
+
+<tr>
+<td>&nbsp;</td>
+
+<td></td>
+</tr>
+
+<tr>
+<td><a href="http://wwwghcc.msfc.nasa.gov/cgi-bin/get-goes?satellite=Meteosat&lat=7&lon=-3&width=800&height=300&palette=spect.pal&zoom=2&type=Animation">W.
+Africa loop</a></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+
+<td></td>
+</tr>
+
+<tr>
+<td><a href="http://www.cira.colostate.edu/Special/CurrWx/g8full1.htm">Col
+St&nbsp;</a>
+<br><a href="http://www.cira.colostate.edu/Special/CurrWx/g8full4.htm">Ir</a></td>
+
+<td></td>
+</tr>
+</table>
+</td>
+
+<td width="4%"></td>
+
+<td width="5%">
+<h3>
+Space Wx</h3>
+</td>
+
+<td width="11%"><a href="http://www.spaceweather.com/">SpaceWeather</a>&nbsp;
+-&nbsp;<a href="https://www.swpc.noaa.gov/">Solar / SWPC </a><br>
+- <a href="http://www.aurorachasers.com/">Aurora
+Chase</a> - <a href="http://www.spacew.com/www/aurora.html">Spacew</a> <br>
+<a href="https://www.swpc.noaa.gov/products/planetary-k-index">K-index</a> - <br>
+- <a href="http://soho.nascom.nasa.gov/">Soho Image</a> - <a href="http://www.aurorawebcam.com/">fairbank
+webcam</a> - <a href="https://lightsoverlapland.com/webcams/">Abisko 
+AuroraCam</a></td>
+
+<td width="5%"><a href="http://www.lmsal.com/solarsoft/latest_events/">Solar activity 
+history</a><br>
+<a href="http://www.atoptics.co.uk/">Atmos 
+Optics</a><p>Time<br>
+<a href="http://www.timeanddate.com/calendar/">Timeanddate</a><br>
+<a href="http://tycho.usno.navy.mil/cgi-bin/timer.pl">Navy</a><br>
+<br>
+Meteor <br>
+<a href="https://fireball.amsmeteors.org/members/imo_view/browse_events">ams - 
+fireball</a></td>
+
+<td width="8%">Stars - <br>
+<a href="http://www.butler.edu/holcomb/">Holcomb Ob</a><br>
+<a href="http://cleardarksky.com/c/Indianapoliskey.html">Clear Sky</a><br>
+Sun Moon <br>
+<a href="http://www.usno.navy.mil/USNO/astronomical-applications/data-services">
+Navy</a>
+<a href="http://aa.usno.navy.mil/data/">Navy2</a> -
+<a href="http://tycho.usno.navy.mil/cgi-bin/timer.pl">Time</a><br>
+<a href="http://aa.usno.navy.mil/data/docs/EarthSeasons.html">Solstice</a> -
+<a href="http://www.timeanddate.com/">timedate</a><br>
+<a href="http://heavens-above.com/main.aspx?Loc=Carmel&Lat=39.978&Lng=-86.118&Alt=260&TZ=EST">
+iridium flare</a> - <a href="http://www.heavens-above.com/">heavens-above</a><br>
+<a href="http://sunearth.gsfc.nasa.gov/eclipse/eclipse.html">Eclipse</a>
+<a href="http://sunearth.gsfc.nasa.gov/eclipse/SEcat/SEdecade2001.html">10year</a><br>
+<a href="http://eclipse.gsfc.nasa.gov/eclipse.html">All Eclipse</a><br>
+<a href="http://ptaff.ca/soleil/?lang=en_CA">daylight graph</a></td>
+
+<td width="6%">Earthquake<br>
+<a href="https://earthquake.usgs.gov/earthquakes/">US Geol</a><br>
+<a href="http://www.eas.slu.edu/eqc/eqcquakes.html">Seismic links</a><br>
+<a href="http://folkworm.ceri.memphis.edu/REQ3/html/index2.html">Memphis Map</a><br>
+<a href="http://www.mgs.md.gov/geology/geohazards/earthquakes_and_maryland.html">
+Maryland MGS</a><p>
+Volcano<br>
+<a href="https://www.volcanodiscovery.com/volcano-map.html">ActiveMap</a> -
+<a href="https://webcams.volcanodiscovery.com/Popocatepetl">Webcams</a> 
+<p>
+<a href="https://droughtmonitor.unl.edu/">Drought Monitor</a></td>
+
+<td width="5%">Astronomy<br>
+<a href="http://www.neave.com/planetarium/">Neave Planetarium</a><br>
+<a href="http://antwrp.gsfc.nasa.gov/apod/astropix.html">Pic of the Day</a><br>
+<a href="http://homepage.ntlworld.com/mjpowell/Astro/Naked-Eye-Planets/Planet-Movements.htm#Movements">
+Naked planets</a><br>
+<a href="http://astrosurf.com/sguisard/">Chile Pics</a></td>
+
+<td width="5%">Mapping / GPS<br>
+<a href="http://www.gpsvisualizer.com">GPS Visualizer</a> - <font size="2">world 
+Aerial - ArcGis</font><br>
+<font size="2"><br>
+</font><a href="https://gpxgenerator.com/">GPX Create via map</a> -
+<a href="http://maplorer.com/view_gpx.html">Viewer</a><p>
+<a href="https://map.what3words.com/kicks.pasta.steer">What3Words mapping</a>
+-
+<a href="https://www.geocachingtoolbox.com/index.php?lang=en&page=w3w">Conv to 
+lat/long</a></td>
+
+<td width="5%">Coordinate Converters<br>
+<a href="http://www.earthpoint.us/Convert.aspx">EarthPt</a> -
+<a href="http://boulter.com/gps/">Boulter</a> <font size="2">(any coord, good 
+maps) - <a href="http://www.rcn.montana.edu/resources/converter.aspx">Montana</a></font></td>
+</tr>
+
+<tr>
+<td width="4%"><a href="http://www.nws.noaa.gov/nwr/nwrrcvr.htm">Weather</a>
+<br><a href="http://www.nws.noaa.gov/nwr/nwrrcvr.htm">Radios</a></td>
+
+<td width="9%"></td>
+
+<td width="8%"></td>
+
+<td width="8%"></td>
+
+<td width="9%"></td>
+
+<td width="4%"></td>
+
+<td width="5%"></td>
+
+<td width="11%">&nbsp;-</td>
+
+<td width="5%"></td>
+
+<td width="8%"></td>
+
+<td width="6%"></td>
+
+<td width="5%"></td>
+
+<td width="5%"></td>
+
+<td width="5%"></td>
+</tr>
+
+<tr>
+<td width="4%"></td>
+
+<td width="9%"></td>
+
+<td width="8%"></td>
+
+<td width="8%"></td>
+
+<td width="9%"></td>
+
+<td width="4%"></td>
+
+<td width="5%"></td>
+
+<td width="11%"></td>
+
+<td width="5%"></td>
+
+<td width="8%"></td>
+
+<td width="6%"></td>
+
+<td width="5%"></td>
+
+<td width="5%"></td>
+
+<td width="5%"></td>
+
+<td width="1%"></td>
+</tr>
+</table></center>
+
+
+
+</body></html>
